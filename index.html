@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Shivam | Developer Portfolio</title>
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; }
+    body { background: #0f172a; color: #f8fafc; line-height: 1.6; }
+    header { text-align: center; padding: 60px 20px; background: #1e293b; border-bottom: 1px solid #334155; }
+    header h1 { font-size: 2.5rem; margin-bottom: 10px; color: #38bdf8; }
+    header p { font-size: 1.1rem; color: #94a3b8; max-width: 600px; margin: 0 auto; }
+    .container { max-width: 900px; margin: 40px auto; padding: 0 20px; }
+    section { margin-bottom: 40px; }
+    h2 { font-size: 1.5rem; margin-bottom: 20px; border-left: 4px solid #38bdf8; padding-left: 12px; }
+    .skills { display: flex; flex-wrap: wrap; gap: 10px; }
+    .skill-tag { background: #1e293b; border: 1px solid #38bdf8; color: #38bdf8; padding: 6px 14px; border-radius: 20px; font-size: 0.9rem; }
+    .projects { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 20px; }
+    .card { background: #1e293b; padding: 20px; border-radius: 8px; border: 1px solid #334155; }
+    .card h3 { color: #f8fafc; margin-bottom: 8px; }
+    .card p { color: #94a3b8; font-size: 0.95rem; }
+    footer { text-align: center; padding: 30px; color: #64748b; font-size: 0.9rem; border-top: 1px solid #1e293b; }
+    a { color: #38bdf8; text-decoration: none; }
+    a:hover { text-decoration: underline; }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Shivam</h1>
+    <p>Software Developer | Building clean, responsive web applications and solving real-world problems.</p>
+  </header>
+
+  <div class="container">
+    <section>
+      <h2>Skills</h2>
+      <div class="skills">
+        <span class="skill-tag">HTML5</span>
+        <span class="skill-tag">CSS3</span>
+        <span class="skill-tag">JavaScript</span>
+        <span class="skill-tag">Git & GitHub</span>
+        <span class="skill-tag">Problem Solving</span>
+      </div>
+    </section>
+
+    <section>
+      <h2>Projects</h2>
+      <div class="projects">
+        <div class="card">
+          <h3>Personal Portfolio Website</h3>
+          <p>A responsive dark-themed developer portfolio built using semantic HTML5 and modern CSS Grid/Flexbox.</p>
+        </div>
+        <div class="card">
+          <h3>Task Manager Web App</h3>
+          <p>An interactive to-do list application supporting task creation, completion tracking, and browser LocalStorage.</p>
+        </div>
+      </div>
+    </section>
+
+    <section>
+      <h2>Connect</h2>
+      <p>GitHub: <a href="https://github.com" target="_blank">https://github.com</a></p>
+    </section>
+  </div>
+
+  <footer>
+    <p>© 2026 Shivam. Built with HTML & CSS.</p>
+  </footer>
+</body>
+</html>
